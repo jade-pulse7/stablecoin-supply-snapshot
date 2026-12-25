@@ -1,0 +1,24 @@
+{
+ "generated_at": "2026-12-25T11:53:22Z",
+ "sources": [
+  "https://stablecoins.llama.fi/stablecoins?includePrices=true",
+  "https://stablecoins.llama.fi/stablecoinchains"
+ ],
+ "counts": {
+  "assets": 491,
+  "assets_with_supply": 369,
+  "assets_with_price": 276,
+  "chains": 218
+ },
+ "definitions": {
+  "circulating_usd": "sum of the peggedUSD block of circulating; other peg units are ignored",
+  "change_24h_pct": "(circulating - circulatingPrevDay) / circulatingPrevDay * 100",
+  "change_30d_pct": "(circulating - circulatingPrevMonth) / circulatingPrevMonth * 100",
+  "missing": "a token/chain with no peggedUSD block is left out, never written as 0"
+ },
+ "caveats": [
+  "DefiLlama is an aggregator: figures are as reported by it, not audited here",
+  "price is the aggregator's price field; it is absent for some assets and is reported blank there",
+  "stablecoinchains.json is fetched but the per-chain table is rebuilt from chainCirculating so that per-chain and per-token sums use the same definition"
+ ]
+}

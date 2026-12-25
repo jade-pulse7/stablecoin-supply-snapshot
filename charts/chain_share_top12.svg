@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="548" viewBox="0 0 900 548" font-family="ui-sans-serif,system-ui,Segoe UI,Helvetica,Arial">
+<rect width="900" height="548" fill="#0f1120"/>
+<text x="24" y="34" fill="#e8ecf8" font-size="20" font-weight="600">Stablecoin supply by chain (top 12)</text>
+<text x="24" y="56" fill="#8b93ad" font-size="12">Sum of each token&#x27;s chainCirculating.current.peggedUSD, grouped by chain</text>
+<text x="180" y="101.68" fill="#c3c9dd" font-size="12" text-anchor="end">Ethereum</text>
+<rect x="190" y="84" width="590.0" height="20" rx="3" fill="#4f7cff"/>
+<text x="788.0" y="101.68" fill="#e8ecf8" font-size="12">130,954,083,730  (46.6%)</text>
+<text x="180" y="137.68" fill="#c3c9dd" font-size="12" text-anchor="end">Tron</text>
+<rect x="190" y="120" width="406.6" height="20" rx="3" fill="#4f7cff"/>
+<text x="604.6" y="137.68" fill="#e8ecf8" font-size="12">90,247,214,264  (32.1%)</text>
+<text x="180" y="173.68" fill="#c3c9dd" font-size="12" text-anchor="end">BSC</text>
+<rect x="190" y="156" width="63.6" height="20" rx="3" fill="#4f7cff"/>
+<text x="261.6" y="173.68" fill="#e8ecf8" font-size="12">14,121,942,581  (5.0%)</text>
+<text x="180" y="209.68" fill="#c3c9dd" font-size="12" text-anchor="end">Solana</text>
+<rect x="190" y="192" width="56.9" height="20" rx="3" fill="#4f7cff"/>
+<text x="254.9" y="209.68" fill="#e8ecf8" font-size="12">12,629,555,026  (4.5%)</text>
+<text x="180" y="245.68" fill="#c3c9dd" font-size="12" text-anchor="end">Hyperliquid L1</text>
+<rect x="190" y="228" width="25.6" height="20" rx="3" fill="#4f7cff"/>
+<text x="223.6" y="245.68" fill="#e8ecf8" font-size="12">5,677,023,753  (2.0%)</text>
+<text x="180" y="281.68" fill="#c3c9dd" font-size="12" text-anchor="end">Base</text>
+<rect x="190" y="264" width="22.9" height="20" rx="3" fill="#4f7cff"/>
+<text x="220.9" y="281.68" fill="#e8ecf8" font-size="12">5,090,347,689  (1.8%)</text>
+<text x="180" y="317.68" fill="#c3c9dd" font-size="12" text-anchor="end">Arbitrum</text>
+<rect x="190" y="300" width="14.5" height="20" rx="3" fill="#4f7cff"/>
+<text x="212.5" y="317.68" fill="#e8ecf8" font-size="12">3,209,112,818  (1.1%)</text>
+<text x="180" y="353.68" fill="#c3c9dd" font-size="12" text-anchor="end">Polygon</text>
+<rect x="190" y="336" width="13.2" height="20" rx="3" fill="#4f7cff"/>
+<text x="211.2" y="353.68" fill="#e8ecf8" font-size="12">2,925,205,871  (1.0%)</text>
+<text x="180" y="389.68" fill="#c3c9dd" font-size="12" text-anchor="end">Arc</text>
+<rect x="190" y="372" width="8.6" height="20" rx="3" fill="#4f7cff"/>
+<text x="206.6" y="389.68" fill="#e8ecf8" font-size="12">1,904,118,349  (0.7%)</text>
+<text x="180" y="425.68" fill="#c3c9dd" font-size="12" text-anchor="end">X Layer</text>
+<rect x="190" y="408" width="5.9" height="20" rx="3" fill="#4f7cff"/>
+<text x="203.9" y="425.68" fill="#e8ecf8" font-size="12">1,304,739,582  (0.5%)</text>
+<text x="180" y="461.68" fill="#c3c9dd" font-size="12" text-anchor="end">Tempo</text>
+<rect x="190" y="444" width="4.9" height="20" rx="3" fill="#4f7cff"/>
+<text x="202.9" y="461.68" fill="#e8ecf8" font-size="12">1,097,835,329  (0.4%)</text>
+<text x="180" y="497.68" fill="#c3c9dd" font-size="12" text-anchor="end">Avalanche</text>
+<rect x="190" y="480" width="4.7" height="20" rx="3" fill="#4f7cff"/>
+<text x="202.7" y="497.68" fill="#e8ecf8" font-size="12">1,034,835,050  (0.4%)</text>
+<text x="24" y="536" fill="#6b7285" font-size="11">USD, 218 chains in snapshot; shares over total 280,865,292,916</text>
+</svg>

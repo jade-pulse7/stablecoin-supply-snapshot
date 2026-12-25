@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="656" viewBox="0 0 900 656" font-family="ui-sans-serif,system-ui,Segoe UI,Helvetica,Arial">
+<rect width="900" height="656" fill="#0f1120"/>
+<text x="24" y="34" fill="#e8ecf8" font-size="20" font-weight="600">Largest stablecoins by circulating supply</text>
+<text x="24" y="56" fill="#8b93ad" font-size="12">Snapshot 2026-12-25 11:53 UTC · source: DefiLlama stablecoins API · USD, peggedUSD block</text>
+<text x="180" y="101.68" fill="#c3c9dd" font-size="12" text-anchor="end">USDT — Tether</text>
+<rect x="190" y="84" width="590.0" height="20" rx="3" fill="#4f7cff"/>
+<text x="788.0" y="101.68" fill="#e8ecf8" font-size="12">169,532,658,156</text>
+<text x="180" y="137.68" fill="#c3c9dd" font-size="12" text-anchor="end">USDC — USD Coin</text>
+<rect x="190" y="120" width="240.9" height="20" rx="3" fill="#4f7cff"/>
+<text x="438.9" y="137.68" fill="#e8ecf8" font-size="12">69,223,983,847</text>
+<text x="180" y="173.68" fill="#c3c9dd" font-size="12" text-anchor="end">USDe — Ethena USDe</text>
+<rect x="190" y="156" width="17.5" height="20" rx="3" fill="#4f7cff"/>
+<text x="215.5" y="173.68" fill="#e8ecf8" font-size="12">5,036,159,816</text>
+<text x="180" y="209.68" fill="#c3c9dd" font-size="12" text-anchor="end">USDS — Sky Dollar</text>
+<rect x="190" y="192" width="15.7" height="20" rx="3" fill="#4f7cff"/>
+<text x="213.7" y="209.68" fill="#e8ecf8" font-size="12">4,519,430,792</text>
+<text x="180" y="245.68" fill="#c3c9dd" font-size="12" text-anchor="end">DAI — Dai</text>
+<rect x="190" y="228" width="12.7" height="20" rx="3" fill="#4f7cff"/>
+<text x="210.7" y="245.68" fill="#e8ecf8" font-size="12">3,636,046,783</text>
+<text x="180" y="281.68" fill="#c3c9dd" font-size="12" text-anchor="end">RLUSD — Ripple USD</text>
+<rect x="190" y="264" width="11.0" height="20" rx="3" fill="#4f7cff"/>
+<text x="209.0" y="281.68" fill="#e8ecf8" font-size="12">3,153,428,133</text>
+<text x="180" y="317.68" fill="#c3c9dd" font-size="12" text-anchor="end">USDG — Global Dollar</text>
+<rect x="190" y="300" width="8.9" height="20" rx="3" fill="#4f7cff"/>
+<text x="206.9" y="317.68" fill="#e8ecf8" font-size="12">2,554,983,344</text>
+<text x="180" y="353.68" fill="#c3c9dd" font-size="12" text-anchor="end">PYUSD — PayPal USD</text>
+<rect x="190" y="336" width="8.6" height="20" rx="3" fill="#4f7cff"/>
+<text x="206.6" y="353.68" fill="#e8ecf8" font-size="12">2,460,104,418</text>
+<text x="180" y="389.68" fill="#c3c9dd" font-size="12" text-anchor="end">USD1 — World Liberty Financial USD</text>
+<rect x="190" y="372" width="6.9" height="20" rx="3" fill="#4f7cff"/>
+<text x="204.9" y="389.68" fill="#e8ecf8" font-size="12">1,972,858,237</text>
+<text x="180" y="425.68" fill="#c3c9dd" font-size="12" text-anchor="end">U — United Stables</text>
+<rect x="190" y="408" width="6.4" height="20" rx="3" fill="#4f7cff"/>
+<text x="204.4" y="425.68" fill="#e8ecf8" font-size="12">1,826,576,708</text>
+<text x="180" y="461.68" fill="#c3c9dd" font-size="12" text-anchor="end">OUSD — Open USD</text>
+<rect x="190" y="444" width="5.3" height="20" rx="3" fill="#4f7cff"/>
+<text x="203.3" y="461.68" fill="#e8ecf8" font-size="12">1,535,627,027</text>
+<text x="180" y="497.68" fill="#c3c9dd" font-size="12" text-anchor="end">USDD — USDD</text>
+<rect x="190" y="480" width="5.1" height="20" rx="3" fill="#4f7cff"/>
+<text x="203.1" y="497.68" fill="#e8ecf8" font-size="12">1,475,109,229</text>
+<text x="180" y="533.68" fill="#c3c9dd" font-size="12" text-anchor="end">USDf — Falcon USD</text>
+<rect x="190" y="516" width="5.1" height="20" rx="3" fill="#4f7cff"/>
+<text x="203.1" y="533.68" fill="#e8ecf8" font-size="12">1,457,814,046</text>
+<text x="180" y="569.68" fill="#c3c9dd" font-size="12" text-anchor="end">USDGO — USDGO</text>
+<rect x="190" y="552" width="4.4" height="20" rx="3" fill="#4f7cff"/>
+<text x="202.4" y="569.68" fill="#e8ecf8" font-size="12">1,262,462,851</text>
+<text x="180" y="605.68" fill="#c3c9dd" font-size="12" text-anchor="end">SOFID — SoFiUSD</text>
+<rect x="190" y="588" width="2.6" height="20" rx="3" fill="#4f7cff"/>
+<text x="200.6" y="605.68" fill="#e8ecf8" font-size="12">758,921,420</text>
+<text x="24" y="644" fill="#6b7285" font-size="11">circulating USD (peggedUSD), top 15 of 369 assets</text>
+</svg>
